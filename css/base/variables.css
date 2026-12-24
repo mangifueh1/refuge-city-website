@@ -1,0 +1,29 @@
+:root {
+  color-scheme: light;
+  --color-primary: #254D3B;
+  --color-deep: #18392C;
+  --color-accent: #D98245;
+  --color-warm-white: #FAF9F5;
+  --color-beige: #EDE5D8;
+  --color-beige-light: #F4F0E8;
+  --color-ink: #252923;
+  --color-muted: #5D625E;
+  --color-border: #D8D8D0;
+
+  --font-display: "DM Serif Display", Georgia, "Times New Roman", serif;
+  --font-body: "DM Sans", "Aptos", "Segoe UI", Arial, sans-serif;
+
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2rem;
+  --space-5: 3rem;
+  --space-6: 4rem;
+  --space-section: clamp(4rem, 7vw, 6rem);
+  --page-gutter: clamp(1.25rem, 4vw, 3rem);
+  --content-width: 80rem;
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-pill: 999px;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}

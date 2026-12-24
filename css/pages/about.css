@@ -1,0 +1,436 @@
+.about-hero {
+  position: relative;
+  display: flex;
+  min-height: min(52rem, 95svh);
+  align-items: flex-end;
+  overflow: hidden;
+  background: var(--color-deep);
+  color: var(--color-warm-white);
+}
+
+.about-hero__image,
+.about-hero__shade {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.about-hero__image {
+  object-fit: cover;
+  object-position: center 48%;
+}
+
+.about-hero__shade {
+  background:
+    linear-gradient(90deg, rgb(15 44 32 / 78%), rgb(18 48 36 / 40%) 70%),
+    linear-gradient(0deg, rgb(14 37 28 / 72%), transparent 72%);
+}
+
+.about-hero__content {
+  position: relative;
+  z-index: 1;
+  padding-top: 9rem;
+  padding-bottom: clamp(4rem, 8vh, 6rem);
+}
+
+.about-hero__content > * {
+  opacity: 0;
+  animation: about-hero-enter 750ms var(--ease-out) both;
+}
+
+.about-hero__content > :nth-child(1) {
+  animation-delay: 80ms;
+}
+
+.about-hero__content > :nth-child(2) {
+  animation-delay: 200ms;
+}
+
+.about-hero__content > :nth-child(3) {
+  animation-delay: 320ms;
+}
+
+.about-hero h1 {
+  margin-top: 1rem;
+  font-size: clamp(3rem, 5vw, 4.5rem);
+}
+
+.about-hero__content > p:last-child {
+  margin-top: 1rem;
+  color: rgb(250 249 245 / 90%);
+  font-size: 1rem;
+}
+
+.about-story {
+  padding-block: clamp(3.5rem, 6.5vw, 6rem);
+  background: var(--color-warm-white);
+}
+
+.about-story__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: clamp(2.5rem, 6vw, 5.5rem);
+}
+
+.about-story__image {
+  aspect-ratio: 4 / 3;
+}
+
+.about-story__copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.875rem;
+}
+
+.about-story__copy h2 {
+  font-size: clamp(2rem, 3vw, 2.75rem);
+}
+
+.about-story__copy > p:not(.eyebrow) {
+  max-width: 34rem;
+  color: var(--color-muted);
+}
+
+.about-story__copy .text-link {
+  margin-top: 0.25rem;
+}
+
+.about-statement {
+  padding-block: clamp(3.5rem, 6vw, 5.5rem);
+}
+
+.about-statement--mission {
+  background: var(--color-beige);
+}
+
+.about-statement--vision {
+  background: var(--color-deep);
+  color: var(--color-warm-white);
+}
+
+.about-statement__grid {
+  display: grid;
+  grid-template-columns: 4fr 8fr;
+  gap: clamp(2rem, 5vw, 4rem);
+}
+
+.about-statement__grid > .eyebrow {
+  padding-top: 0.5rem;
+}
+
+.about-statement__copy {
+  max-width: 49rem;
+}
+
+.about-statement__copy h2 {
+  font-size: clamp(2rem, 3.2vw, 2.75rem);
+}
+
+.about-statement__copy p {
+  max-width: 40rem;
+  margin-top: 1rem;
+  color: var(--color-muted);
+}
+
+.about-statement--vision .about-statement__copy p {
+  color: rgb(250 249 245 / 78%);
+}
+
+.about-beliefs {
+  padding-block: clamp(4rem, 6.5vw, 6rem);
+  background: var(--color-warm-white);
+}
+
+.about-beliefs__grid {
+  display: grid;
+  grid-template-columns: 4fr 8fr;
+  gap: clamp(2rem, 5vw, 4rem);
+}
+
+.about-section-intro .eyebrow {
+  margin-bottom: 0.75rem;
+}
+
+.about-section-intro h2 {
+  font-size: clamp(2rem, 3vw, 2.75rem);
+}
+
+.about-section-intro > p:last-child {
+  max-width: 23rem;
+  margin-top: 0.75rem;
+  color: var(--color-muted);
+  font-size: 0.9375rem;
+}
+
+.about-beliefs__list {
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--color-border);
+  list-style: none;
+}
+
+.about-beliefs__item {
+  display: grid;
+  grid-template-columns: 2rem minmax(7rem, 1fr) minmax(0, 2fr);
+  align-items: start;
+  gap: 1rem;
+  padding-block: 1rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.about-beliefs__number {
+  padding-top: 0.25rem;
+  color: var(--color-primary);
+  font-size: 0.6875rem;
+  letter-spacing: 0.06em;
+}
+
+.about-beliefs__item h3,
+.about-leader h3,
+.about-value h3 {
+  font-size: 1.125rem;
+}
+
+.about-beliefs__item > p {
+  color: var(--color-muted);
+  font-size: 0.875rem;
+  line-height: 1.55;
+}
+
+.about-beliefs__item:nth-child(2),
+.about-leader:nth-child(2),
+.about-value:nth-child(2) {
+  transition-delay: 100ms;
+}
+
+.about-beliefs__item:nth-child(3),
+.about-leader:nth-child(3),
+.about-value:nth-child(3) {
+  transition-delay: 200ms;
+}
+
+.about-beliefs__item:nth-child(4),
+.about-value:nth-child(4) {
+  transition-delay: 300ms;
+}
+
+.about-leadership {
+  padding-block: clamp(4rem, 6.5vw, 6rem);
+  border-block: 1px solid var(--color-border);
+  background: var(--color-beige);
+}
+
+.about-leadership__heading {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: end;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.about-leadership__heading > p {
+  max-width: 32rem;
+  justify-self: end;
+  color: var(--color-muted);
+  font-size: 0.9375rem;
+}
+
+.about-leadership__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1rem, 2vw, 2rem);
+}
+
+.about-leader img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  margin-bottom: 0.875rem;
+  border-radius: var(--radius-md);
+  background: var(--color-beige-light);
+  object-fit: cover;
+  object-position: center 35%;
+}
+
+.about-leader h3 {
+  font-size: 1.125rem;
+}
+
+.about-leader__role {
+  margin-top: 0.25rem;
+  color: var(--color-primary);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.about-leader > p:last-child {
+  max-width: 25rem;
+  margin-top: 0.5rem;
+  color: var(--color-muted);
+  font-size: 0.8125rem;
+  line-height: 1.55;
+}
+
+.about-values {
+  padding-block: clamp(4rem, 6.5vw, 6rem);
+  background: var(--color-warm-white);
+}
+
+.about-values .about-section-intro {
+  margin-bottom: 1.5rem;
+}
+
+.about-values__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: clamp(1.5rem, 4vw, 3rem);
+  border-top: 1px solid var(--color-border);
+}
+
+.about-value {
+  padding-block: 1.125rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.about-value p {
+  margin-top: 0.375rem;
+  color: var(--color-muted);
+  font-size: 0.875rem;
+}
+
+.about-invite {
+  position: relative;
+  display: grid;
+  min-height: 28rem;
+  place-items: center;
+  overflow: hidden;
+  background: var(--color-deep);
+  color: var(--color-warm-white);
+  text-align: center;
+}
+
+.about-invite__image,
+.about-invite__shade {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.about-invite__image {
+  object-fit: cover;
+  object-position: center 48%;
+}
+
+.about-invite__shade {
+  background: rgb(17 48 36 / 72%);
+}
+
+.about-invite__content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+  padding-block: 4rem;
+}
+
+.about-invite h2 {
+  max-width: 48rem;
+  font-size: clamp(2.5rem, 5vw, 4rem);
+}
+
+@keyframes about-hero-enter {
+  from {
+    opacity: 0;
+    transform: translateY(1rem);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 700px) {
+  .about-hero {
+    min-height: max(34rem, 82svh);
+  }
+
+  .about-hero__image {
+    object-position: 55% center;
+  }
+
+  .about-hero__shade {
+    background:
+      linear-gradient(90deg, rgb(15 44 32 / 73%), rgb(18 48 36 / 35%)),
+      linear-gradient(0deg, rgb(14 37 28 / 78%), transparent 76%);
+  }
+
+  .about-hero__content {
+    padding-top: 8rem;
+    padding-bottom: 3.5rem;
+  }
+
+  .about-hero h1 {
+    font-size: clamp(2.5rem, 9vw, 3.5rem);
+  }
+
+  .about-story__grid,
+  .about-statement__grid,
+  .about-beliefs__grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .about-statement__grid > .eyebrow {
+    padding-top: 0;
+  }
+
+  .about-beliefs__item {
+    grid-template-columns: 1.75rem minmax(0, 1fr);
+    gap: 0.5rem 0.75rem;
+  }
+
+  .about-beliefs__item > p {
+    grid-column: 2;
+  }
+
+  .about-leadership__heading {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+
+  .about-leadership__heading > p {
+    justify-self: start;
+  }
+
+  .about-leadership__grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .about-leader img {
+    max-height: 32rem;
+    aspect-ratio: 4 / 3;
+  }
+
+  .about-invite {
+    min-height: 25rem;
+  }
+}
+
+@media (max-width: 520px) {
+  .about-values__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-invite__break {
+    display: none;
+  }
+}

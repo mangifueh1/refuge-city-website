@@ -1,0 +1,439 @@
+body[data-page="get-involved"] .site-header:not(.is-scrolled) {
+  background: transparent;
+}
+
+body[data-page="get-involved"] .site-header.is-scrolled {
+  background: var(--color-deep);
+}
+
+@media (max-width: 520px) {
+  body[data-page="get-involved"] .site-header .site-header__visit {
+    display: inline-flex;
+    min-height: 2.25rem;
+    padding-inline: 0.875rem;
+    font-size: 0.75rem;
+  }
+}
+
+.get-involved-page {
+  overflow: hidden;
+  background: var(--color-warm-white);
+  color: var(--color-ink);
+}
+
+.involved-progress {
+  position: fixed;
+  z-index: 60;
+  inset: 0 auto auto 0;
+  width: 100%;
+  height: 2px;
+  transform: scaleX(0);
+  transform-origin: left center;
+  background: var(--color-accent);
+  pointer-events: none;
+}
+
+.involved-hero {
+  position: relative;
+  display: flex;
+  min-height: 39.75rem;
+  align-items: flex-end;
+  overflow: hidden;
+  background: var(--color-deep);
+  color: var(--color-warm-white);
+}
+
+.involved-hero__media,
+.involved-hero__shade {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.involved-hero__media {
+  overflow: hidden;
+}
+
+.involved-hero__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 55%;
+  animation: involved-zoom 14s var(--ease-out) both;
+}
+
+.involved-hero__shade {
+  background: linear-gradient(0deg, rgb(24 57 44 / 96%) 0%, rgb(24 57 44 / 67%) 42%, rgb(24 57 44 / 35%) 100%);
+}
+
+.involved-hero__content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding-block: 7rem 3rem;
+}
+
+.involved-kicker {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--color-beige);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.involved-kicker::before {
+  width: 0.375rem;
+  height: 0.375rem;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  background: var(--color-accent);
+  content: "";
+}
+
+.involved-kicker--green {
+  color: var(--color-primary);
+}
+
+.involved-hero h1 {
+  max-width: 18rem;
+  color: var(--color-warm-white);
+  font-size: 2rem;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+.involved-hero__intro {
+  max-width: 24rem;
+  color: var(--color-beige);
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.involved-section {
+  padding-block: 4rem;
+}
+
+.involved-intro {
+  background: var(--color-warm-white);
+}
+
+.involved-groups,
+.involved-membership {
+  border-block: 1px solid var(--color-border);
+  background: var(--color-beige);
+}
+
+.involved-ministries {
+  background: var(--color-warm-white);
+}
+
+.involved-serving {
+  background: var(--color-deep);
+  color: var(--color-warm-white);
+}
+
+.involved-closing {
+  background: var(--color-primary);
+  color: var(--color-warm-white);
+}
+
+.involved-intro__grid,
+.involved-groups__grid,
+.involved-serving__grid,
+.involved-closing__grid {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.involved-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.875rem;
+}
+
+.involved-copy h2,
+.involved-section-heading h2 {
+  max-width: 38rem;
+  font-size: 1.875rem;
+  line-height: 1.2;
+}
+
+.involved-copy p:not(.involved-kicker) {
+  max-width: 42rem;
+  color: var(--color-muted);
+  font-size: 0.9375rem;
+  line-height: 1.7;
+}
+
+.involved-copy--light h2 {
+  color: var(--color-warm-white);
+}
+
+.involved-copy--light p:not(.involved-kicker) {
+  color: var(--color-beige);
+}
+
+.involved-photo,
+.ministry-card__photo {
+  overflow: hidden;
+  background: var(--color-beige);
+}
+
+.involved-photo {
+  border-radius: var(--radius-md);
+}
+
+.involved-photo img,
+.ministry-card__photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.involved-photo img {
+  aspect-ratio: 4 / 3;
+}
+
+.involved-button {
+  width: 100%;
+  margin-top: 0.375rem;
+}
+
+.involved-section-heading {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.625rem;
+  margin-bottom: 1.5rem;
+}
+
+.ministry-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.ministry-card {
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-warm-white);
+  transition: transform 250ms var(--ease-out), box-shadow 250ms var(--ease-out);
+}
+
+.ministry-card__photo {
+  aspect-ratio: 16 / 10;
+}
+
+.ministry-card__photo img {
+  transition: transform 500ms var(--ease-out);
+}
+
+.ministry-card__copy {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1.125rem;
+}
+
+.ministry-card h3 {
+  color: var(--color-ink);
+  font-size: 1.375rem;
+}
+
+.ministry-card p {
+  color: var(--color-muted);
+  font-size: 0.875rem;
+  line-height: 1.65;
+}
+
+.involved-reveal {
+  opacity: 1;
+  transform: none;
+  transition: opacity 700ms var(--ease-out), transform 750ms var(--ease-out);
+}
+
+.involved-reveal--media {
+  transition-duration: 750ms;
+}
+
+.get-involved-motion-ready .involved-reveal:not(.is-visible) {
+  opacity: 0;
+  transform: translateY(24px);
+}
+
+.get-involved-motion-ready .involved-reveal--media:not(.is-visible) {
+  transform: translateY(20px) scale(1.03);
+}
+
+.involved-reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+@keyframes involved-zoom {
+  from { transform: scale(1); }
+  to { transform: scale(1.06); }
+}
+
+@media (hover: hover) {
+  .ministry-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 36px rgb(37 41 35 / 10%);
+  }
+
+  .ministry-card:hover img {
+    transform: scale(1.035);
+  }
+}
+
+@media (min-width: 768px) {
+  .involved-hero {
+    min-height: 45rem;
+  }
+
+  .involved-hero__content {
+    padding-bottom: 4.5rem;
+  }
+
+  .involved-hero h1 {
+    max-width: 32rem;
+    font-size: 3.5rem;
+  }
+
+  .involved-hero__intro {
+    font-size: 1.125rem;
+  }
+
+  .involved-section {
+    padding-block: 5.5rem;
+  }
+
+  .involved-intro__grid,
+  .involved-groups__grid,
+  .involved-serving__grid,
+  .involved-closing__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+    gap: 3rem;
+  }
+
+  .involved-intro__photo {
+    order: 2;
+  }
+
+  .involved-groups__photo {
+    order: 2;
+  }
+
+  .involved-serving__photo {
+    order: 2;
+  }
+
+  .involved-copy h2,
+  .involved-section-heading h2 {
+    font-size: 2.5rem;
+  }
+
+  .involved-button {
+    width: auto;
+  }
+
+  .involved-section-heading {
+    margin-bottom: 2rem;
+  }
+
+  .ministry-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+  }
+
+  .ministry-card__copy {
+    padding: 1.375rem;
+  }
+
+  .involved-membership__grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 3rem;
+  }
+
+  .involved-membership__grid .involved-button {
+    min-width: 15rem;
+  }
+}
+
+@media (min-width: 1100px) {
+  .involved-hero {
+    min-height: 48.75rem;
+  }
+
+  .involved-hero__image {
+    object-position: center 48%;
+  }
+
+  .involved-hero h1 {
+    max-width: 44rem;
+    font-size: 5rem;
+  }
+
+  .involved-hero__intro {
+    font-size: 1.25rem;
+  }
+
+  .involved-intro__grid,
+  .involved-groups__grid,
+  .involved-serving__grid,
+  .involved-closing__grid {
+    gap: 5rem;
+  }
+
+  .involved-section {
+    padding-block: 6rem;
+  }
+
+  .involved-copy h2,
+  .involved-section-heading h2 {
+    font-size: 3rem;
+  }
+
+  .involved-copy p:not(.involved-kicker) {
+    font-size: 1.0625rem;
+  }
+
+  .ministry-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .involved-hero__image,
+  .involved-reveal,
+  .involved-reveal--media,
+  .ministry-card,
+  .ministry-card__photo img {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .get-involved-motion-ready .involved-reveal,
+  .get-involved-motion-ready .involved-reveal--media,
+  .get-involved-motion-ready .involved-reveal:not(.is-visible) {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .involved-progress {
+    display: none;
+  }
+}

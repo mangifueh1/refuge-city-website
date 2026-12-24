@@ -1,0 +1,19 @@
+.page-placeholder {
+  display: flex;
+  min-height: min(70vh, 52rem);
+  align-items: center;
+  padding-block: 9rem 5rem;
+  background: var(--color-warm-white);
+}
+
+.page-placeholder__content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.25rem;
+}
+
+.page-placeholder__content > p:not(.eyebrow) {
+  max-width: 40rem;
+  color: var(--color-muted);
+}
