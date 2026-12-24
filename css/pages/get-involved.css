@@ -6,15 +6,6 @@ body[data-page="get-involved"] .site-header.is-scrolled {
   background: var(--color-deep);
 }
 
-@media (max-width: 520px) {
-  body[data-page="get-involved"] .site-header .site-header__visit {
-    display: inline-flex;
-    min-height: 2.25rem;
-    padding-inline: 0.875rem;
-    font-size: 0.75rem;
-  }
-}
-
 .get-involved-page {
   overflow: hidden;
   background: var(--color-warm-white);

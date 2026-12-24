@@ -576,9 +576,3 @@ body[data-page="gatherings"] .site-header__visit {
     transform: none !important;
   }
 }
-
-@media (max-width: 520px) {
-  body[data-page="gatherings"] .site-header .site-header__visit {
-    display: inline-flex;
-  }
-}

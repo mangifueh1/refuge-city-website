@@ -545,13 +545,6 @@ body[data-page="resources"] .site-header .primary-nav.is-open {
 }
 
 @media (max-width: 47.99rem) {
-  body[data-page="resources"] .site-header .site-header__visit {
-    display: inline-flex;
-    min-height: 2.25rem;
-    padding-inline: 0.875rem;
-    font-size: 0.75rem;
-  }
-
   .resources-page .section {
     padding-block: 3rem;
   }

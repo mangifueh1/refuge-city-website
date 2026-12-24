@@ -144,6 +144,10 @@ body:not([data-page="home"]) .site-header {
     gap: 1rem;
   }
 
+  .site-header .site-header__visit {
+    display: none;
+  }
+
   .menu-toggle {
     display: inline-flex;
   }
@@ -192,9 +196,5 @@ body:not([data-page="home"]) .site-header {
 
   .brand__name {
     font-size: 1.125rem;
-  }
-
-  .site-header .site-header__visit {
-    display: none;
   }
 }
